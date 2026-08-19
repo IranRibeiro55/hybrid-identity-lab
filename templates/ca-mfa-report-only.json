@@ -1,0 +1,20 @@
+{
+  "displayName": "ca-00-TEMPLATE-report-only-mfa",
+  "state": "enabledForReportingButNotEnforced",
+  "notes": "Template only. Do not import into production. Replace any GUIDs you add.",
+  "conditions": {
+    "users": {
+      "includeUsers": ["All"],
+      "excludeUsers": [],
+      "excludeGroups": ["REPLACE_WITH_BREAKGLASS_GROUP_ID"]
+    },
+    "applications": {
+      "includeApplications": ["All"]
+    },
+    "clientAppTypes": ["all"]
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": ["mfa"]
+  }
+}
